@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mitosis-memory-skills",
+  "version": "1.0.0",
+  "description": "Skills for a user's private Mitosis memory — connect sources, ask questions with citations, recall, remember durable facts, ingest conversations, and check status — plus the Mitosis MCP servers.",
+  "author": {
+    "name": "Mitosis Labs",
+    "email": "pj@mitosislabs.ai",
+    "url": "https://mitosislabs.ai"
+  },
+  "homepage": "https://mitosislabs.ai",
+  "repository": "https://github.com/OperatingSystem-1/mitosis-memory-skills",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "search",
+    "retrieval",
+    "citations",
+    "knowledge-graph",
+    "rag",
+    "skills",
+    "mcp"
+  ]
+}
